@@ -1,0 +1,6 @@
+{
+  "name": "LuminaCam",
+  "description": "Camera và trình chỉnh sửa ảnh phong cách iPhone tối ưu hiệu năng cho Samsung A12 Nacho với bộ lọc màu GPU, Photographic Styles và công cụ hậu kỳ trực quan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

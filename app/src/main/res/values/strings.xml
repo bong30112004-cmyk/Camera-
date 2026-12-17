@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LuminaCam</string>
+
+    <!-- Camera Screen -->
+    <string name="camera_permission_title">Cho phép truy cập Camera</string>
+    <string name="camera_permission_desc">LuminaCam chỉ sử dụng quyền Camera để chụp ảnh và xem trước bộ lọc màu iPhone theo thời gian thực. Thư viện ảnh dùng bộ chọn an toàn của Android.</string>
+    <string name="camera_permission_grant">Cấp quyền Camera</string>
+    <string name="camera_permission_open_settings">Mở Cài đặt</string>
+    <string name="camera_shutter_desc">Chụp ảnh</string>
+    <string name="camera_switch_lens_desc">Đổi camera trước và sau</string>
+    <string name="camera_open_gallery_desc">Mở trình chỉnh sửa hoặc chọn ảnh từ thư viện</string>
+    <string name="camera_flash_desc">Chế độ đèn Flash</string>
+    <string name="camera_timer_desc">Hẹn giờ chụp</string>
+    <string name="camera_grid_desc">Bật hoặc tắt lưới bố cục 3x3</string>
+    <string name="camera_aspect_desc">Tỷ lệ khung hình</string>
+    <string name="camera_settings_desc">Cài đặt hiệu năng Samsung A12</string>
+    <string name="camera_styles_toggle">Phong cách</string>
+    <string name="camera_filters_toggle">Bộ lọc</string>
+    <string name="camera_tone_label">Sắc thái</string>
+    <string name="camera_warmth_label">Độ ấm</string>
+    <string name="camera_ev_label">EV %1$+.1f</string>
+    <string name="camera_saving">Đang xử lý &amp; lưu…</string>
+    <string name="camera_saved_toast">Đã lưu vào Pictures/LuminaCam</string>
+    <string name="camera_capture_error">Không thể chụp ảnh. Vui lòng thử lại.</string>
+    <string name="camera_thermal_notice">Chế độ mát máy: đã tối ưu khung hình cho Exynos 850</string>
+    <string name="camera_unavailable">Không tìm thấy camera trên thiết bị. Bạn vẫn có thể chọn ảnh từ thư viện để chỉnh sửa.</string>
+    <string name="camera_pick_photo_cta">Chọn ảnh từ thư viện</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Tối ưu Samsung A12 Nacho</string>
+    <string name="settings_subtitle">Cân chỉnh hiệu năng GPU Mali-G52 &amp; lưu trữ</string>
+    <string name="settings_quality_title">Chế độ xử lý ảnh</string>
+    <string name="settings_quality_balanced">Cân bằng (Khuyên dùng)</string>
+    <string name="settings_quality_balanced_desc">Xem trước GPU mượt 30fps, xuất ảnh tối đa 4000px sắc nét</string>
+    <string name="settings_quality_speed">Ưu tiên tốc độ</string>
+    <string name="settings_quality_speed_desc">Giảm tải bộ nhớ, chụp liên tiếp nhanh hơn</string>
+    <string name="settings_grid_title">Lưới bố cục 3x3</string>
+    <string name="settings_haptic_title">Phản hồi rung khi thao tác</string>
+    <string name="settings_mirror_front_title">Lật gương ảnh camera trước</string>
+
+    <!-- Editor Screen -->
+    <string name="editor_title">Chỉnh sửa ảnh</string>
+    <string name="editor_back_desc">Quay lại camera</string>
+    <string name="editor_undo_desc">Hoàn tác</string>
+    <string name="editor_redo_desc">Làm lại</string>
+    <string name="editor_reset">Đặt lại</string>
+    <string name="editor_save">Lưu</string>
+    <string name="editor_pick_another">Chọn ảnh khác</string>
+    <string name="editor_compare_hold">Nhấn giữ để xem ảnh gốc</string>
+    <string name="editor_original_badge">GỐC</string>
+    <string name="editor_tab_filters">Bộ lọc</string>
+    <string name="editor_tab_adjust">Điều chỉnh</string>
+    <string name="editor_tab_crop">Cắt &amp; Xoay</string>
+    <string name="editor_filter_intensity">Cường độ</string>
+    <string name="editor_saved_toast">Đã lưu bản chỉnh sửa mới vào Pictures/LuminaCam</string>
+    <string name="editor_save_error">Lỗi khi lưu ảnh. Vui lòng thử lại.</string>
+    <string name="editor_empty_title">Chưa có ảnh nào được chọn</string>
+    <string name="editor_empty_desc">Chụp một bức ảnh mới hoặc chọn ảnh từ thư viện để bắt đầu chỉnh màu chuẩn iPhone.</string>
+    <string name="editor_rotate_left_desc">Xoay trái 90 độ</string>
+    <string name="editor_flip_h_desc">Lật ngang</string>
+    <string name="editor_flip_v_desc">Lật dọc</string>
+    <string name="editor_straighten">Nghiêng</string>
+</resources>
